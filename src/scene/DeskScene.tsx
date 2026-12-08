@@ -248,9 +248,13 @@ function coverTexture(style: { title: string; sub: string; color: string }, w: n
         ctx.stroke();
       });
       ctx.fillStyle = GOLD;
+      ctx.shadowColor = "rgba(233, 190, 105, 0.72)";
+      ctx.shadowBlur = Math.max(2, h * 0.12);
       ctx.font = `700 ${Math.round(h * 0.5)}px 'Bricolage Grotesque', 'Inter', sans-serif`;
       ctx.textBaseline = "middle";
       ctx.fillText(style.title.toUpperCase(), w / 2, h / 2 + 1);
+      ctx.shadowBlur = 0;
+      ctx.shadowColor = "transparent";
       ctx.textBaseline = "alphabetic";
     } else if (spine) {
       ctx.lineWidth = Math.max(2, w * 0.06);
@@ -264,6 +268,8 @@ function coverTexture(style: { title: string; sub: string; color: string }, w: n
       ctx.translate(w / 2, h / 2);
       ctx.rotate(-Math.PI / 2);
       ctx.fillStyle = GOLD;
+      ctx.shadowColor = "rgba(233, 190, 105, 0.72)";
+      ctx.shadowBlur = Math.max(2, w * 0.08);
       ctx.font = `700 ${Math.round(w * 0.42)}px 'Bricolage Grotesque', 'Inter', sans-serif`;
       ctx.textBaseline = "middle";
       ctx.fillText(style.title.toUpperCase(), 0, 0);

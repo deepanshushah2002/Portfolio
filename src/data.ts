@@ -56,15 +56,15 @@ export const copy = {
     "Everything about me is on this desk. Drag things around, open the résumé, take my card or stamp your way to LinkedIn.",
   deskNote: "Open to Flutter Developer · Mobile · Internship roles",
   deskNoteSmall: "Delhi · Noida · Gurugram · Remote",
-  photoCaption: "Ghaziabad, 2024",
-  year: "2024",
+  photoCaption: "Ghaziabad",
+  year: "2026",
 };
 
 /** Text inside the book pages. Keep it short so it fits on a page. */
 export const about = {
   paragraphs: [
-    "B.Tech Computer Science student at R.D. Engineering College, Ghaziabad, with a sharp focus on mobile development. I build production-ready Flutter apps with clean architecture, proper state management, and solid Firebase backends.",
-    "Currently in my final year and shipping real projects every day — one commit at a time. Looking for Flutter Developer internships and entry-level roles in Delhi NCR.",
+    "B.Tech Computer Science graduate (2025) from R.D. Engineering College, Ghaziabad, with a strong focus on mobile app development. I build production-ready Flutter applications using clean architecture, efficient state management, and robust Firebase backends.",
+    "A 2025 graduate passionate about turning ideas into real-world applications, continuously building, learning, and improving one commit at a time. Currently seeking Flutter Developer opportunities, including internships and entry-level roles, in Delhi NCR.",
   ],
   values: [
     "Build it right the first time: clean architecture, proper separation of concerns.",
@@ -217,12 +217,6 @@ export const experience = [
   },
 ];
 
-/**
- * First project = large featured card.
- * image: "/images/myapp.png"  → static screenshot
- * video: "/videos/myapp.mp4"  → hover to play, leave to stop
- * Leave both empty for the built-in placeholder.
- */
 export const projects = [
   {
     title: "ResumeLab",
@@ -244,7 +238,7 @@ export const projects = [
     repo: "https://github.com/deepanshushah2002",
     live: "",
     image: "",
-    video: "", // e.g. "/videos/cinemax.mp4"
+    video: "/videos/Cinemax.mp4",
   },
   {
     title: "NewsWire",
@@ -255,7 +249,7 @@ export const projects = [
     repo: "https://github.com/deepanshushah2002",
     live: "",
     image: "",
-    video: "",
+    video: "/videos/NewsApp.mp4",
   },
   {
     title: "Quiz Master",
@@ -266,7 +260,7 @@ export const projects = [
     repo: "https://github.com/deepanshushah2002",
     live: "",
     image: "",
-    video: "",
+    video: "/videos/QuizMaster.mp4",
   },
 ];
 
@@ -284,24 +278,24 @@ export const bookCovers: Record<
   contact: { title: "Contact", sub: "Let's build something", color: "#3a1a0a" },
 };
 
-/** The roadmap. 8 entries looks best. */
+
 export const journey = [
   {
     year: "2019",
     title: "Aced Class X",
     place: "Secondary School",
-    text: "Scored 91% in CBSE boards. First proof that consistent effort compounds.",
+    text: "CBSE boards. First proof that consistent effort compounds.",
     tag: "Education",
   },
   {
     year: "2021",
     title: "Class XII Science",
     place: "Senior Secondary School",
-    text: "88% in PCM + Computer Science. Wrote my first real programs here.",
+    text: "PCM + Computer Science. Wrote my first real programs here.",
     tag: "Education",
   },
   {
-    year: "2022",
+    year: "2021",
     title: "Started B.Tech CSE",
     place: "R.D. Engineering College",
     text: "Chose Computer Science with one goal: build things that actually work.",
@@ -329,10 +323,10 @@ export const journey = [
     tag: "Building",
   },
   {
-    year: "2026",
+    year: "2025",
     title: "Final year",
     place: "R.D. Engineering College",
-    text: "Graduating with 8.2 CGPA and 5 shipped Flutter apps in my portfolio.",
+    text: "Graduating and 5 shipped Flutter apps in my portfolio.",
     tag: "Now",
   },
   {
