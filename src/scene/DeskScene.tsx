@@ -975,7 +975,12 @@ export default function DeskScene({
       <CameraRig progress={progress} compact={compact} gameActive={gameActive} resumeActive={resumeActive} dragging={dragging} />
       {!lowPower && (
         <EffectComposer multisampling={0}>
-          <Bloom mipmapBlur intensity={0.55} luminanceThreshold={0.85} luminanceSmoothing={0.2} />
+          <Bloom
+            mipmapBlur
+            intensity={resumeActive ? 0.12 : 0.55}
+            luminanceThreshold={resumeActive ? 0.98 : 0.85}
+            luminanceSmoothing={0.2}
+          />
           <Vignette offset={0.3} darkness={0.75} />
         </EffectComposer>
       )}

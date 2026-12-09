@@ -85,12 +85,12 @@ export const screenCode = {
   ],
 };
 
-/** The 4 big numbers under the hero. */
+/** The big numbers under the hero. */
 export const metrics = [
   { value: "5+", label: "Flutter apps shipped" },
   { value: "16+", label: "technologies in stack" },
   { value: "2+", label: "years building with Flutter" },
-  { value: "8.2", label: "CGPA in B.Tech CSE" },
+  { value: "B.Tech CSE",label: "Open to Work" },
 ];
 
 export type CaseStudy = {
@@ -206,16 +206,17 @@ export const experience = [
     company: "R.D. Engineering College, Ghaziabad",
     period: "2022 – 2026",
     place: "Ghaziabad, UP",
-    points: ["CGPA: 8.2 / 10 · Mobile and Cloud Technologies focus"],
+    points: ["Mobile and Cloud Technologies focus"],
   },
   {
     role: "Class XII — Science (PCM + CS)",
     company: "Senior Secondary School",
     period: "2021 – 2022",
     place: "India",
-    points: ["Score: 88% · CBSE Board"],
+    points: ["CBSE Board"],
   },
 ];
+
 
 export const projects = [
   {
