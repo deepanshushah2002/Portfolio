@@ -1,8 +1,3 @@
-/* =====================================================================
-   YOUR CONTENT LIVES HERE. This is the only source file you need to edit.
-   Filled for: Deepanshu Shah — Flutter Developer
-   ===================================================================== */
-
 export const profile = {
   name: "Deepanshu Shah",
   first: "Deepanshu",
@@ -160,14 +155,14 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: "ndmc311",
-    tag: "Web · Live at NDMC ICCC",
+    tag: "React · Live at NDMC ICCC",
     title: "A live analytics dashboard used inside NDMC's command centre.",
     summary:
       "Turns raw 311 complaint Excel exports into real-time pendency dashboards and officer-wise PDF/Excel reports.",
     problem:
       "NDMC staff were manually processing hundreds of 311 complaint rows in Excel. There was no quick way to see which officer had the most pending work or export a clean report.",
     approach: [
-      "Built a web tool that reads exported Excel files and generates live pendency dashboards instantly",
+      "Built with React: reads exported Excel files and generates live pendency dashboards instantly",
       "Added officer-wise report generation — exports PDF and Excel with one click",
       "Gated access with Firebase Auth and an admin toggle so only authorised staff can log in",
     ],
@@ -175,7 +170,7 @@ export const caseStudies: CaseStudy[] = [
       { value: "Live", label: "at NDMC ICCC" },
       { value: "PDF + Excel", label: "auto-reports" },
     ],
-    stack: ["HTML", "CSS", "JavaScript", "Firebase Auth", "Firestore"],
+    stack: ["React", "Firebase Auth", "Firestore"],
     diagram: [
       { label: "Excel upload", kind: "in" },
       { label: "Firebase Auth", kind: "aws" },
